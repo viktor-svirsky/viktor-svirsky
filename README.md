@@ -32,7 +32,6 @@ Principal engineer in NYC. iOS apps, Go and AI tools on the side.
 | [**todoist-ai-agent**](https://github.com/viktor-svirsky/todoist-ai-agent) | 23 | Autonomous Claude agent that monitors Todoist tasks labeled `AI` and acts on them. TypeScript. |
 | [**swagger2locustio**](https://github.com/viktor-svirsky/swagger2locustio) | 8 | Generate `locustfile.py` load-test scripts from OpenAPI / Swagger specs. Python · [PyPI](https://pypi.org/project/swagger2locustio/). |
 | [**ai_orchestrator**](https://github.com/viktor-svirsky/ai_orchestrator) | 1 | Multi-provider AI CLI (Ollama / Claude / Gemini) with parallel queries, smart verification, autonomous Plan→Code→Test→Review pipelines, and checkpoint/resume. Python. |
-| [**awesome-ios-device-automation**](https://github.com/viktor-svirsky/awesome-ios-device-automation) | 1 | Tools for driving real iPhones and iPads in tests, CI and AI agents |
 <!-- FEATURED_PROJECTS:end -->
 
 <sub>↑ Auto-updated daily from my public, starred repos via [`.github/workflows/update-profile.yml`](.github/workflows/update-profile.yml).</sub>
