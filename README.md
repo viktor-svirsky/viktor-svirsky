@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm Viktor 👋</h1>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/viktor-svirskyi/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/viktor-svirskyi/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&cacheSeconds=86400"></a>
   <img alt="NYC" src="https://img.shields.io/badge/NYC-UTC--5-1f6feb?style=flat-square">
 </p>
 
