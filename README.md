@@ -29,10 +29,11 @@ Principal engineer in NYC. I build [**Tether**](https://github.com/viktor-svirsk
 <!-- FEATURED_PROJECTS:start -->
 | Project | ⭐ | What it does |
 |---|---:|---|
-| [**tether**](https://github.com/viktor-svirsky/tether) | 96 | Use your iPhone data on any device: Windows, Mac, Linux, Android, iPad or a travel router. Over WireGuard, as phone traffic instead of hotspot traffic. |
+| [**tether**](https://github.com/viktor-svirsky/tether) | 104 | Use your iPhone data on any device: Windows, Mac, Linux, Android, iPad or a travel router. Over WireGuard, as phone traffic instead of hotspot traffic. |
 | [**todoist-ai-agent**](https://github.com/viktor-svirsky/todoist-ai-agent) | 23 | Autonomous Claude agent that monitors Todoist tasks labeled `AI` and acts on them. TypeScript. |
 | [**swagger2locustio**](https://github.com/viktor-svirsky/swagger2locustio) | 8 | Generate `locustfile.py` load-test scripts from OpenAPI / Swagger specs. Python · [PyPI](https://pypi.org/project/swagger2locustio/). |
 | [**ai_orchestrator**](https://github.com/viktor-svirsky/ai_orchestrator) | 1 | Multi-provider AI CLI (Ollama / Claude / Gemini) with parallel queries, smart verification, autonomous Plan→Code→Test→Review pipelines, and checkpoint/resume. Python. |
+| [**awesome-ios-device-automation**](https://github.com/viktor-svirsky/awesome-ios-device-automation) | 1 | Tools for driving real iPhones and iPads in tests, CI and AI agents |
 <!-- FEATURED_PROJECTS:end -->
 
 <sub>↑ Auto-updated daily from my public, starred repos via [`.github/workflows/update-profile.yml`](.github/workflows/update-profile.yml).</sub>
